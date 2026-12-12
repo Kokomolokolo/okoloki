@@ -1,0 +1,53 @@
+<!doctype html>
+
+<html lang="en">
+    <head>
+        <link rel="icon" href="../textures/favicon.png" type="image/png">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>All okoloki with you?</title>
+        <link rel="stylesheet" href="../static/Homepage/design.css">
+    </head>
+    <body>
+        <div class="greeting">{% if username %}
+            <h1>Welcome, {{ username }}!</h1>
+        {% endif %}
+        </div>
+        {% include 'navbar.html' %}
+        <main>
+        <div class="headers">
+            <h1>OKOLOKI.COM</h1>
+            <h2>Not the village</h2>
+        </div>
+        <div class="searchbar">
+            <input type="text" placeholder="Search for a programm">
+        </div>
+        <div class="button-container">
+            <input type="button" name="" id="tiktok_wrapped" onclick="window.location.href='/tiktok_wrapped'"></input>
+            <input type="button" name="" id="office" onclick="window.location.href='/office'"></input>
+            <input type="button" id="bevcraft" onclick="window.location.href='/bevcraft'"></input>
+            <input type="button" id="soccer_surfer" onclick="window.location.href='/soccer_surfer'"></input>
+            <input type="button" name="" id="mnist" onclick="window.location.href='/mnist'"></input>
+            <input type="button" id="dungeon" onclick="window.location.href='/dungeon'"></input>
+            <input type="button" id="planets" onclick="window.location.href='/procedual_planets'"></input>
+            <input id="voxxel_engine" type="button" onclick="window.location.href='/voxxel_engine'" ></input>
+            <input id="winter_game" type="button" onclick="window.location.href='/winter_game'" ></input>
+            <input type="button" name="" id="minesweeper" onclick="window.location.href='/minesweeper'"></input>
+            <input type="button" id="boid_sim" onclick="window.location.href='/boid_sim'"></input>
+            <input type="button" name="" id="game_of_life" onclick="window.location.href='/game_of_life'"></input>
+            <input id="partical_sim" type="button" onclick="window.location.href='/partical_sim'" ></input>
+            <input type="button" name="" id="cat_memory" onclick="window.location.href='/cat_memory'"></input>
+            <input id="falling_sand" type="button" onclick="window.location.href='/falling_sand'" ></input>
+            <input type="button" name="" id="soft_bodies" onclick="window.location.href='/soft_bodies'"></input>
+            <input type="button" name="" id="planet_sim" onclick="window.location.href='/planet_sim'"></input>
+            <input type="button"  id="pong" onclick="window.location.href='/pong'"></input>
+            <input id="blackjack" type="button" onclick="window.location.href='/blackjack'" ></input>
+            <input type="button" name="" id="encrypter" onclick="window.location.href='/encrypter'"></input>
+            <input type="button" id="imposter" onclick="window.location.href='/imposter'"></input>
+	        <input type="button" name="" id="coming_soon" onclick="alert('COMING SOON!!')"></input>
+        </div>
+
+        </main>
+        <script  src="../static/Homepage/main.js"></script>
+    </body>
+</html>
+<!--
