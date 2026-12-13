@@ -86,5 +86,9 @@ pub fn routes() -> Router<SqlitePool> {
             "/office",
             ServeFile::new(base.join("templates/errorsoftheoffice.html")),
         )
+        .route_service(
+            "/the_long_flight",
+            ServeFile::new(base.join("templates/flying_adventure.html")),
+        )
         .fallback_service(ServeFile::new(base.join("templates/index.html")))
 }
